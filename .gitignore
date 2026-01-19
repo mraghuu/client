@@ -39,6 +39,11 @@ testem.log
 /typings
 __screenshots__/
 
+# SSL
+ssl/localhost-key.pem
+ssl/localhost.pem
+
+
 # System files
 .DS_Store
 Thumbs.db
